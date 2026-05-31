@@ -14,14 +14,10 @@ dependencies = [
     "openpyxl>=3.1.5",
 ]
 
-[project.scripts]
-batch-tts = "batch_tts:main"
-
 [[tool.uv.index]]
 url = "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple/"
 default = true
 
-[build-system]
-requires = ["uv_build>=0.9.2,<0.10.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
 

@@ -147,13 +147,13 @@ with gr.Blocks() as demo:
         # ══════════════════════════════════════════════════════
         with gr.Tab("TTS 生成"):
             # ── 单条生成 ──────────────────────────────────────
-            text_input = gr.Textbox(label="Text to synthesize", lines=4)
-            dropdown_voices = gr.Dropdown(choices=[], label="Voice (ShortName)", interactive=True)
-            output_path = gr.Textbox(label="Output path", value="output.mp3")
+            text_input = gr.Textbox(label="待合成文本", lines=4)
+            dropdown_voices = gr.Dropdown(choices=[], label="音色 (ShortName)", interactive=True)
+            output_path = gr.Textbox(label="输出路径", value="output.mp3")
             with gr.Row():
-                generate_button = gr.Button("Generate Audio")
+                generate_button = gr.Button("生成音频")
                 update_row_button = gr.Button("更新选中行")
-            output_audio = gr.Audio(label="Output Audio", interactive=False)
+            output_audio = gr.Audio(label="输出音频", interactive=False)
 
             # ── Excel 导入 ────────────────────────────────────
             gr.Markdown("---")
@@ -248,3 +248,4 @@ with gr.Blocks() as demo:
     demo.load(on_load, outputs=[dropdown_voices, voice_table])
 
 demo.queue().launch()
+
