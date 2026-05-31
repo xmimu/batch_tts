@@ -9,3 +9,5 @@ wheels/
 # Virtual environments
 .venv
 *.mp3
+*.xlsx
+output/
